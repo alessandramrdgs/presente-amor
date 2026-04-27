@@ -1,0 +1,116 @@
+/* ======== BODY ======== */
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(45deg, #fce4ec, #f8bbd0);
+  text-align: center;
+  overflow-x: hidden;
+}
+
+/* ======== CONTAINER ======== */
+.container {
+  max-width: 400px;
+  margin: 100px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  animation: aparecer 1s ease;
+}
+
+/* ======== BOTÕES ======== */
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  background: #ff4081;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: #e91e63;
+}
+
+/* ======== IMAGENS ======== */
+img {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 15px;
+  transition: transform 0.3s;
+}
+
+img:hover {
+  transform: scale(1.05);
+}
+
+/* ======== CORAÇÕES ======== */
+.coracao {
+  position: fixed;
+  font-size: 20px;
+  animation: subir 5s linear infinite;
+}
+
+/* ======== ANIMAÇÕES ======== */
+@keyframes subir {
+  from { transform: translateY(100vh); }
+  to { transform: translateY(-10vh); }
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ======== ENVELOPE / CARTA ======== */
+.envelope {
+  position: relative;
+  width: 300px;
+  height: 200px;
+  background: #ffe4c4; /* cor tipo papel */
+  margin: 40px auto;
+  cursor: pointer;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  overflow: hidden;
+}
+
+/* TAMPA DO ENVELOPE */
+.tampa {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: #ffdab9; /* cor da tampa mais escura */
+  top: 0;
+  left: 0;
+  transform-origin: top;
+  transition: transform 0.8s ease;
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+
+/* CARTA */
+.carta {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: #fff8dc; /* cor da carta tipo papel */
+  top: 100%;
+  left: 0;
+  padding: 20px;
+  box-sizing: border-box;
+  transition: top 0.8s ease;
+  border-radius: 8px;
+}
+
+/* ABRIR */
+.envelope.aberto .tampa {
+  transform: rotateX(180deg);
+}
+
+.envelope.aberto .carta {
+  top: 0;
+}
