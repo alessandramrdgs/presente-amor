@@ -58,7 +58,7 @@ function proximoNivel() {
           <p>
             Feliz Aniversário Meu amor❤️<br><br>
             Obrigada por tudo, sou grata de te ter na minha vida. Você é muito importante para mim, aprendo e evoluo ao seu lado. <br><br>
-           Cada momento com vc é especial 💖Que nesse dia você aproveite muito mais um ciclo se iniciando na sua vida, torço que essa fase 
+           Cada momento ao seu lado são especiais. Que nesse dia você aproveite muito mais um ciclo se iniciando na sua vida, torço que essa fase 
            venha repleta de novas conquistas e muitas felicidades. Vou estar ao seu lado.
             
           </p>
