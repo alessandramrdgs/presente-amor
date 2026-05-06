@@ -104,6 +104,7 @@ img:hover {
   box-sizing: border-box;
   transition: top 0.8s ease;
   border-radius: 8px;
+   overflow-y: scroll;
 }
 
 /* ABRIR */
